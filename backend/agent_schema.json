@@ -1,0 +1,53 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "GameCoachAPI",
+    "version": "1.0.0",
+    "description": "API for Game Coach agent"
+  },
+  "paths": {
+    "/analyzeGameplay": {
+      "post": {
+        "description": "Analyze gameplay video and provide coaching insights",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "s3Key": {
+                    "type": "string",
+                    "description": "S3 key of uploaded video"
+                  },
+                  "coachStyle": {
+                    "type": "string",
+                    "description": "Coaching style"
+                  }
+                },
+                "required": ["s3Key"]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "analysis": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+package-lock.json
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+frontend/dist/
+
+# Misc
+.DS_Store
+
+# Environment variables (all .env files)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+
+# CDK
+cdk.out/
+*.js
+*.d.ts
+!jest.config.js
+*.js.map
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# AWS
+.aws-sam/
+*.zip
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Video files (all formats - large files)
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mkv
+*.flv
+*.wmv
+*.m4v
+*.mpg
+*.mpeg
+
+# Audio files (large files)
+*.wav
+*.mp3
+*.flac
+*.aac
+*.ogg
+
+# Image files (large)
+*.psd
+*.ai
+*.sketch
+
+# Archives (large files)
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep README files in test directories
+!test-videos/README.md
+!test-video/README.md
+
+# Test results
+test-results-*.json
+test-invoke.json
+
+# FFmpeg binaries (large files)
+lambda-layers/ffmpeg/bin/
+lambda-layers/ffmpeg/lib/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*~
+

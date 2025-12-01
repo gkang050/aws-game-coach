@@ -1,0 +1,27 @@
+{
+  "name": "aws-game-coach",
+  "version": "1.0.0",
+  "description": "GenAI Game Coach - Real-time gameplay feedback using AWS services",
+  "scripts": {
+    "frontend:install": "cd frontend && npm install",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "backend:install": "cd backend && pip install -r requirements.txt",
+    "cdk:install": "cd infrastructure && npm install",
+    "cdk:deploy": "cd infrastructure && npm run cdk deploy",
+    "cdk:destroy": "cd infrastructure && npm run cdk destroy",
+    "install:all": "npm run frontend:install && npm run cdk:install"
+  },
+  "keywords": [
+    "aws",
+    "bedrock",
+    "rekognition",
+    "transcribe",
+    "game",
+    "coach",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
